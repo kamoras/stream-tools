@@ -34,7 +34,7 @@ export default defineConfig(({ mode }) => {
       outDir: resolve(import.meta.dirname, 'dist/public'),
       emptyOutDir: true,
       target: 'chrome103',
-      rollupOptions: {
+      rolldownOptions: {
         input: {
           index: resolve(clientRoot, 'index.html'),
           control: resolve(clientRoot, 'control.html'),
